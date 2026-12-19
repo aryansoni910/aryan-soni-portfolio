@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Aryan Soni – Android &amp; Flutter Developer</title>
+<meta name="description" content="Portfolio of Aryan Soni, an Android and Flutter developer. Explore mobile app projects, skills, education, and contact details.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&amp;family=IBM+Plex+Sans:wght@400;500&amp;display=swap">
+<style>
+:root{--bg:#f4f7f6;--surface:#fff;--ink:#12202b;--muted:#51636f;--line:#d5dfdb;--accent:#0d7a4a;--panel:#10241c;--panel-ink:#e8f5ee;--lime:#3ddc84;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e1714;--surface:#15211c;--ink:#e6f0ec;--muted:#9bb0a7;--line:#26372f;--accent:#3ddc84;--panel:#0a110e;--panel-ink:#e8f5ee;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0e1714;--surface:#15211c;--ink:#e6f0ec;--muted:#9bb0a7;--line:#26372f;--accent:#3ddc84;--panel:#0a110e;--panel-ink:#e8f5ee;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.65 "IBM Plex Sans",system-ui,sans-serif}
+h1,h2,h3{font-family:"Bricolage Grotesque","Segoe UI",sans-serif;line-height:1.1;margin:0}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+header.nav{display:flex;justify-content:space-between;align-items:center;padding:20px 0;gap:16px;flex-wrap:wrap}
+.nav b{font:700 20px "Bricolage Grotesque",sans-serif}
+.nav nav{display:flex;gap:20px;flex-wrap:wrap}
+.nav nav a{text-decoration:none;color:var(--muted)}
+.nav nav a:hover{color:var(--ink)}
+.hero{display:grid;grid-template-columns:1.2fr .8fr;gap:48px;align-items:center;padding:56px 0 88px}
+.hero h1{font-size:clamp(40px,6.4vw,76px);font-weight:800;letter-spacing:-.03em}
+.hero .role{font:500 20px "Bricolage Grotesque",sans-serif;color:var(--accent);margin:16px 0 8px}
+.hero p{max-width:46ch;color:var(--muted);margin:0 0 28px}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;padding:12px 22px;border-radius:10px;border:2px solid var(--ink);text-decoration:none;font-weight:500}
+.btn.primary{background:var(--ink);color:var(--bg)}
+.btn:hover{border-color:var(--accent)}
+.phone{justify-self:center;width:260px;border:8px solid var(--panel);border-radius:36px;background:var(--panel);color:var(--panel-ink);padding:18px 14px;box-shadow:0 24px 40px -24px rgba(0,0,0,.45)}
+.phone h3{font-size:17px;margin:4px 6px 14px}
+.row{display:flex;align-items:center;gap:10px;padding:11px 10px;border-radius:14px;background:rgba(255,255,255,.07);margin-bottom:8px;font-size:14px}
+.row i{width:10px;height:10px;border-radius:50%;background:var(--lime);flex:none}
+.row.wait i{background:#f5c542}.row.off i{background:#7a8a83}
+.row span{margin-left:auto;font-size:12px;opacity:.7}
+.fab{margin:14px 6px 2px auto;width:46px;height:46px;border-radius:16px;background:var(--lime);color:#06241a;display:grid;place-items:center;font:700 24px sans-serif}
+section{padding:72px 0;border-top:1px solid var(--line)}
+section h2{font-size:clamp(30px,4vw,44px);letter-spacing:-.02em;margin-bottom:28px}
+.about ul{padding:0;list-style:none;max-width:62ch;margin:0}
+.about li{padding:10px 0 10px 22px;position:relative}
+.about li:before{content:"";position:absolute;left:0;top:21px;width:8px;height:8px;border-radius:2px;background:var(--accent)}
+.stack{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px 40px}
+.stack h3{font-size:18px;margin-bottom:8px}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips span{border:1px solid var(--line);background:var(--surface);padding:3px 11px;border-radius:99px;font-size:15px}
+.proj{background:var(--surface);border:1px solid var(--line);border-radius:6px 22px 6px 22px;padding:28px;margin-bottom:22px}
+.proj header{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:baseline;margin-bottom:6px}
+.proj h3{font-size:24px}
+.tag{font-size:14px;color:var(--accent);font-weight:500}
+.proj ul{margin:12px 0 16px;padding-left:20px;color:var(--muted)}
+.proj li{margin-bottom:4px}
+.proj .chips span{font-size:14px;background:var(--bg)}
+.proj a.src{display:inline-block;margin-top:14px;font-weight:500;color:var(--accent)}
+.edu{max-width:62ch}
+.edu p{margin:4px 0;color:var(--muted)}
+.links{display:flex;gap:10px 22px;flex-wrap:wrap;font-weight:500}
+footer{padding:36px 0 48px;color:var(--muted);font-size:15px;border-top:1px solid var(--line)}
+@media (max-width:760px){.hero{grid-template-columns:1fr;padding-top:24px}.phone{order:-1}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="nav"><b>Aryan Soni</b>
+<nav aria-label="Sections"><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#education">Education</a><a href="#resume">Resume</a><a href="#contact">Contact</a></nav></header>
+<main>
+<div class="hero">
+<div>
+<h1>Hi, I’m Aryan Soni</h1>
+<div class="role">Android Developer | Kotlin | Jetpack Compose | Flutter</div>
+<p>Building modern mobile apps with clean architecture, offline-first storage and seamless API integration.</p>
+<div class="btns">
+<a class="btn primary" href="#projects">View projects</a>
+<a class="btn" href="https://drive.google.com/file/d/1-F1yXGrFVf-afQ3ym54fsoaCrIH8JbQg/view?usp=sharing">Download resume</a>
+<a class="btn" href="https://github.com/aryansoni910">GitHub</a>
+<a class="btn" href="#contact">Contact me</a>
+</div>
+</div>
+<div class="phone" aria-label="Illustration of a pickup tracking screen">
+<h3>My pickups</h3>
+<div class="row"><i></i>Plastic · Collected<span>Today</span></div>
+<div class="row wait"><i></i>Paper · On the way<span>10:30</span></div>
+<div class="row off"><i></i>Metal · Scheduled<span>Fri</span></div>
+<div class="fab" aria-hidden="true">+</div>
+</div>
+</div>
+<section id="about" class="about">
+<h2>About me</h2>
+<ul>
+<li>B.Tech Computer Science graduate (2026) from Jabalpur.</li>
+<li>I build Flutter and Kotlin apps for Android.</li>
+<li>I completed a 3-month internship at Infograins.</li>
+</ul>
+</section>
+<section id="skills">
+<h2>My tech stack</h2>
+<div class="stack">
+<div><h3>Languages</h3><div class="chips"><span>Kotlin</span><span>Java</span><span>Dart</span><span>C++</span></div></div>
+<div><h3>UI development</h3><div class="chips"><span>Jetpack Compose</span><span>XML</span><span>Material 3</span><span>Flutter</span></div></div>
+<div><h3>Architecture</h3><div class="chips"><span>MVVM</span><span>Clean Architecture</span><span>Hilt</span><span>Koin</span><span>GetX</span></div></div>
+<div><h3>Networking</h3><div class="chips"><span>Retrofit</span><span>Dio</span><span>Volley</span><span>REST APIs</span><span>Socket.IO</span><span>Coroutines &amp; Flow</span></div></div>
+<div><h3>Database &amp; backend</h3><div class="chips"><span>Room</span><span>SQLite</span><span>Firebase</span><span>Spring Boot</span></div></div>
+<div><h3>Tools</h3><div class="chips"><span>Android Studio</span><span>VS Code</span><span>Git &amp; GitHub</span><span>Postman</span></div></div>
+</div>
+</section>
+<section id="projects">
+<h2>My mobile projects</h2>
+<article class="proj">
+<header><h3>SCRPOO – Smart garbage collection</h3><span class="tag">Android</span></header>
+<ul><li>Dual-module app (user and admin) for scheduling waste pickups.</li><li>Offline storage with Room and secure login with Firebase Authentication.</li><li>Cloud Messaging and real-time pickup tracking for instant status updates.</li></ul>
+<div class="chips"><span>Kotlin</span><span>Jetpack Compose</span><span>MVVM</span><span>Firebase</span><span>Room</span></div>
+<a class="src" href="https://github.com/aryansoni910/Scrpoo_Userside">View on GitHub</a>
+</article>
+<article class="proj">
+<header><h3>Student &amp; Teacher Utility App</h3><span class="tag">Android</span></header>
+<ul><li>Role-based campus app with attendance, timetable and campus navigation.</li><li>Firebase sync, Retrofit APIs, Google Maps SDK and Hilt dependency injection.</li><li>Room caching keeps schedules and attendance available offline.</li></ul>
+<div class="chips"><span>Kotlin</span><span>Jetpack Compose</span><span>MVVM</span><span>Retrofit</span><span>Google Maps</span><span>Room</span><span>Hilt</span></div>
+<a class="src" href="https://github.com/aryansoni910/StudentUtilityApp">View on GitHub</a>
+</article>
+<article class="proj">
+<header><h3>E-Shopping Android App</h3><span class="tag">Infograins internship</span></header>
+<ul><li>User authentication, product listing and details, wishlist, cart and profile management.</li><li>REST API integration with Volley, including profile image upload.</li><li>RecyclerView with Glide for image loading; SharedPreferences for session data.</li></ul>
+<div class="chips"><span>Kotlin</span><span>XML</span><span>MVVM</span><span>Volley</span><span>Glide</span><span>RecyclerView</span></div>
+</article>
+<article class="proj">
+<header><h3>Jewel Cart</h3><span class="tag">Android</span></header>
+<ul><li>Jewellery shopping app with product browsing, cart and checkout.</li><li>Source code is on my GitHub profile.</li></ul>
+<div class="chips"><span>Kotlin</span><span>Android</span></div>
+<a class="src" href="https://github.com/aryansoni910/JewlKart">View on GitHub</a>
+</article>
+<article class="proj">
+<header><h3>Taxi Booking App</h3><span class="tag">Infograins internship</span></header>
+<ul><li>Customer and driver flows with pickup and drop location selection.</li><li>Google Maps with live location and real-time updates over Socket.IO.</li></ul>
+<div class="chips"><span>Kotlin</span><span>Google Maps</span><span>Retrofit</span><span>Socket.IO</span></div>
+</article>
+<article class="proj">
+<header><h3>CDIX Mobile App</h3><span class="tag">Infograins internship</span></header>
+<ul><li>Authentication screens, role selection and an identity verification flow.</li><li>Form validation, API calls with Dio and declarative navigation with GoRouter.</li></ul>
+<div class="chips"><span>Flutter</span><span>Dart</span><span>GetX</span><span>GoRouter</span><span>Dio</span></div>
+</article>
+</section>
+<section id="education" class="edu">
+<h2>Education and certifications</h2>
+<h3>B.Tech – Computer Science and Engineering</h3>
+<p>Gyan Ganga Institute of Technology, Jabalpur</p>
+<p>2022–2026, CGPA 7.86/10</p>
+<h3 style="margin-top:28px">Certifications</h3>
+<p>Android Development Certification, NeatRoots</p>
+<p>Data Structures &amp; Algorithms Certification, Apna College</p>
+</section>
+<section id="resume" class="edu">
+<h2>Resume</h2>
+<div class="proj" style="max-width:560px">
+<h3>Aryan Soni</h3>
+<p style="margin:6px 0 14px;color:var(--muted)">Android &amp; Flutter Developer. B.Tech Computer Science, 2022–2026, CGPA 7.86/10.</p>
+<p style="margin:0">For my resume, email <a href="mailto:soniaryan2004.sdl@gmail.com" style="color:var(--accent);font-weight:500">soniaryan2004.sdl@gmail.com</a></p>
+<div class="btns" style="margin-top:16px"><a class="btn primary" href="https://drive.google.com/file/d/1-F1yXGrFVf-afQ3ym54fsoaCrIH8JbQg/view?usp=sharing">Download resume</a></div>
+</div>
+</section>
+<section id="contact">
+<h2>Let’s connect</h2>
+<div class="links">
+<a href="mailto:soniaryan2004.sdl@gmail.com">soniaryan2004.sdl@gmail.com</a>
+<a href="https://linkedin.com/in/aryan-soni-448a32253">LinkedIn</a>
+<a href="https://github.com/aryansoni910">GitHub</a>
+</div>
+</section>
+</main>
+<footer>© 2026 Aryan Soni. Jabalpur, Madhya Pradesh.</footer>
+</div>
+<script>document.querySelectorAll('a[href^="http"],a[href^="mailto"]').forEach(a=>{a.target='_blank';a.rel='noopener noreferrer'});</script>
+</body>
+</html>
